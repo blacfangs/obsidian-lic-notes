@@ -40,12 +40,11 @@ An op amp has two inputs, one output and two supply pins.
 | $\pm V_S$ | Supply rails | Limit the output swing |
 
 ## The 741 inside
-
 ![[741-schematic.svg|900]]
-*Internal schematic of the LM741 (your original figure, kept as vector art).*
+*Internal schematic of the LM741.*
 
-> [!tip] You may be required to memorise this circuit 😄
-> Don't memorise the wires — memorise the **blocks** and what each does:
+> [!Abstract]- Light work
+> ![[he tryna hold back tears 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭.jpg]]
 
 ```tikz
 \usetikzlibrary{arrows.meta}

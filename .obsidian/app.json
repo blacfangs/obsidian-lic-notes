@@ -1,9 +1,9 @@
 {
- "defaultViewMode": "preview",
- "readableLineLength": true,
- "showLineNumber": false,
- "attachmentFolderPath": "assets",
- "newFileLocation": "root",
- "showInlineTitle": false,
- "propertiesInDocument": "hidden"
+  "defaultViewMode": "preview",
+  "readableLineLength": true,
+  "showLineNumber": false,
+  "attachmentFolderPath": "assets",
+  "newFileLocation": "root",
+  "showInlineTitle": false,
+  "propertiesInDocument": "hidden"
 }
