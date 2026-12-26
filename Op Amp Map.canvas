@@ -1,0 +1,388 @@
+{
+ "nodes": [
+  {
+   "id": "1 The Op Amp",
+   "type": "file",
+   "file": "1 The Op Amp/1 The Op Amp.md",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "1.1 First Stage",
+   "type": "file",
+   "file": "1 The Op Amp/1.1 First Stage.md",
+   "x": 0,
+   "y": 130,
+   "width": 300,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "1.2 Current Mirrors",
+   "type": "file",
+   "file": "1 The Op Amp/1.2 Current Mirrors.md",
+   "x": 0,
+   "y": 260,
+   "width": 300,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "1.3 Second Stage",
+   "type": "file",
+   "file": "1 The Op Amp/1.3 Second Stage.md",
+   "x": 0,
+   "y": 390,
+   "width": 300,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "1.4 Output Stage",
+   "type": "file",
+   "file": "1 The Op Amp/1.4 Output Stage.md",
+   "x": 0,
+   "y": 520,
+   "width": 300,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "1.6 Ideal vs Real Op Amp",
+   "type": "file",
+   "file": "1 The Op Amp/1.6 Ideal vs Real Op Amp.md",
+   "x": 0,
+   "y": 650,
+   "width": 300,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "2.1 Inverting Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.1 Inverting Amplifier.md",
+   "x": 420,
+   "y": 0,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.2 Non-inverting Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.2 Non-inverting Amplifier.md",
+   "x": 420,
+   "y": 130,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.4 Differentiator",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.4 Differentiator.md",
+   "x": 420,
+   "y": 260,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.5 Integrator",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.5 Integrator.md",
+   "x": 420,
+   "y": 390,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.6 Differential Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.6 Differential Amplifier.md",
+   "x": 420,
+   "y": 520,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.7 Summing Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.7 Summing Amplifier.md",
+   "x": 420,
+   "y": 650,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.10 Instrumentation Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.10 Instrumentation Amplifier.md",
+   "x": 420,
+   "y": 780,
+   "width": 300,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "2.8 Logarithmic Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.8 Logarithmic Amplifier.md",
+   "x": 840,
+   "y": 0,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "2.8.2 Transistor Log Amp",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.8.2 Transistor Log Amp.md",
+   "x": 840,
+   "y": 130,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "2.8.3 Matched Transistor Log Amp",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.8.3 Matched Transistor Log Amp.md",
+   "x": 840,
+   "y": 260,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "2.8.4 Practical Log Amp",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.8.4 Practical Log Amp.md",
+   "x": 840,
+   "y": 390,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "2.11 Antilog Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.11 Antilog Amplifier.md",
+   "x": 840,
+   "y": 520,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "2.12 Matched Transistor Antilog Amplifier",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.12 Matched Transistor Antilog Amplifier.md",
+   "x": 840,
+   "y": 650,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "2.13 Improved Matched Transistor Antilog",
+   "type": "file",
+   "file": "2 Linear and Non-linear Amplifiers/2.13 Improved Matched Transistor Antilog.md",
+   "x": 840,
+   "y": 780,
+   "width": 300,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "5 Voltage Regulators",
+   "type": "file",
+   "file": "5 Voltage Regulators/5 Voltage Regulators.md",
+   "x": 1260,
+   "y": 0,
+   "width": 300,
+   "height": 90,
+   "color": "2"
+  },
+  {
+   "id": "5.1 Reference, Sampling and Error Amplifier",
+   "type": "file",
+   "file": "5 Voltage Regulators/5.1 Reference, Sampling and Error Amplifier.md",
+   "x": 1260,
+   "y": 130,
+   "width": 300,
+   "height": 90,
+   "color": "2"
+  },
+  {
+   "id": "5.2 Series, Shunt and Switching Control",
+   "type": "file",
+   "file": "5 Voltage Regulators/5.2 Series, Shunt and Switching Control.md",
+   "x": 1260,
+   "y": 260,
+   "width": 300,
+   "height": 90,
+   "color": "2"
+  },
+  {
+   "id": "5.3 Practical Series Regulator",
+   "type": "file",
+   "file": "5 Voltage Regulators/5.3 Practical Series Regulator.md",
+   "x": 1260,
+   "y": 390,
+   "width": 300,
+   "height": 90,
+   "color": "2"
+  },
+  {
+   "id": "Problem Set 1 - Log and Antilog",
+   "type": "file",
+   "file": "Problem Sets/Problem Set 1 - Log and Antilog.md",
+   "x": 840,
+   "y": 960,
+   "width": 300,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "Problem Set 2 - Regulators",
+   "type": "file",
+   "file": "Problem Sets/Problem Set 2 - Regulators.md",
+   "x": 1260,
+   "y": 560,
+   "width": 300,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "4 Active Filters",
+   "type": "file",
+   "file": "4 Active Filters/4 Active Filters.md",
+   "x": 1680,
+   "y": 0,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.1 Butterworth and Chebyshev",
+   "type": "file",
+   "file": "4 Active Filters/4.1 Butterworth and Chebyshev.md",
+   "x": 1680,
+   "y": 130,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.2 First and Second-Order Low-Pass",
+   "type": "file",
+   "file": "4 Active Filters/4.2 First and Second-Order Low-Pass.md",
+   "x": 1680,
+   "y": 260,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.3.1 Sallen-Key",
+   "type": "file",
+   "file": "4 Active Filters/4.3.1 Sallen-Key.md",
+   "x": 1680,
+   "y": 390,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.3.2 Multiple Feedback",
+   "type": "file",
+   "file": "4 Active Filters/4.3.2 Multiple Feedback.md",
+   "x": 1680,
+   "y": 520,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.4 State-Variable Filter",
+   "type": "file",
+   "file": "4 Active Filters/4.4 State-Variable Filter.md",
+   "x": 1680,
+   "y": 650,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.5 High-Pass and Band-Pass",
+   "type": "file",
+   "file": "4 Active Filters/4.5 High-Pass and Band-Pass.md",
+   "x": 1680,
+   "y": 780,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  },
+  {
+   "id": "4.6 Switched-Capacitor Filters",
+   "type": "file",
+   "file": "4 Active Filters/4.6 Switched-Capacitor Filters.md",
+   "x": 1680,
+   "y": 910,
+   "width": 300,
+   "height": 90,
+   "color": "3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "1 The Op Amp",
+   "fromSide": "right",
+   "toNode": "2.1 Inverting Amplifier",
+   "toSide": "left"
+  },
+  {
+   "id": "e1",
+   "fromNode": "2.1 Inverting Amplifier",
+   "fromSide": "right",
+   "toNode": "2.8 Logarithmic Amplifier",
+   "toSide": "left"
+  },
+  {
+   "id": "e2",
+   "fromNode": "2.6 Differential Amplifier",
+   "fromSide": "left",
+   "toNode": "2.10 Instrumentation Amplifier",
+   "toSide": "left"
+  },
+  {
+   "id": "e3",
+   "fromNode": "2.2 Non-inverting Amplifier",
+   "fromSide": "right",
+   "toNode": "5 Voltage Regulators",
+   "toSide": "left"
+  },
+  {
+   "id": "e4",
+   "fromNode": "2.13 Improved Matched Transistor Antilog",
+   "fromSide": "bottom",
+   "toNode": "Problem Set 1 - Log and Antilog",
+   "toSide": "top"
+  },
+  {
+   "id": "e5",
+   "fromNode": "5.3 Practical Series Regulator",
+   "fromSide": "bottom",
+   "toNode": "Problem Set 2 - Regulators",
+   "toSide": "top"
+  }
+ ]
+}
