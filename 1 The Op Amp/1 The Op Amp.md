@@ -13,7 +13,7 @@ aliases: [The op amp, Op amp, 741]
 
 ## Symbol
 
-An op amp has two inputs, one output and two supply pins.
+An op amp usually has two inputs, one output and two supply pins.
 
 ```tikz
 \usepackage{circuitikz}
