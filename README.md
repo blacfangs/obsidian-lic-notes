@@ -86,3 +86,4 @@ The notes use Obsidian links, callouts and TikZ circuits, so they look best in O
 > **Wave generation and shaping circuits** is not covered yet. It may be added later, depending on the lecturer. Filters and slew rate were not taught in class but are included: they were set as self-study, with the TI handbook given as a source.
 
 The [course outline](01%20Course%20Outline.md) marks which topics have notes and which are still to come.
+   
